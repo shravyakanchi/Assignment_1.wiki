@@ -15,5 +15,11 @@
 ![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/Child%20Branch.JPG)
 ![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/Child%20Branch%201.JPG)
 ![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/Issue.JPG)
-## Fork 
+## Fork
 ![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/Fork%201.JPG)
+
+# Welcome to the Assignment_2 wiki!
+
+## Creation of HTML Page 
+## Adding icons & recently visited sites on given google page
+## Creation of Grid of colors using CSS elements  
