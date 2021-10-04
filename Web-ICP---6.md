@@ -5,9 +5,9 @@
 
 ### Description about the "Find the Recipe and Location Finder" Application : 
 
-* Firstly, I have created the accounts in both "Foursquare" and "EDAMAM" APIS and generated the ID and Secret Key and used them in the Environment.ts file.
-* After that I have imported the same file into search-recipe.component.ts file in order to access the near by venues and Recipes of the entered dish.
-* I have used "Foursquare" API in order to return a list of venues/restaurants/places near the current location or any searched locations matching a search term.
+* Firstly, I have created the accounts in both "Foursquare" and "EDAMAM" APIS and generated the ID and Secret Key after which used them in the Environment.ts file.
+* Later I have imported the same file into search-recipe.component.ts file in order to access the near by venues and Recipes of the entered dish.
+* I have used "Foursquare" API in order to return a list of venues/restaurants/places near the current location or any searched locations by the user.
 * I have used "EDAMAM" API in order to get the list of different recipes for a particular dish that is entered by the user into our web application.
 * I have written the logic for this application in Angular that gets the information from Foursquare and EDAMAM APIs and used the HTML and CSS files in order to display the web page in a way which is shown in the Output screenshots below.
 
@@ -41,10 +41,10 @@
 ![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%206/Search_Component_ts_2.png)
 
 ## Description of how the Application works: 
-* Initially the Home page is displayed with the small line describing the use of the Application. This home page has the home,Search recipe and contact us hyper links.
+* Initially the Home page is displayed with the small description about what the Web Application does. This page has the home,Search recipe and contact us hyper links.
 * When the search recipe is clicked the page is navigated to the respective which serves the actual purpose of this application which is to find the recipe and the nearby venues for the entered the food item.
 * First a pop up appears asking the user to allow or deny the page to access the current location.
-* When the user enters a food item in the "recipe name" search bar and clicks the "search" button the list of different ways to make the dish are displayed under "how to make" section of the web page.
+* after allowing the browser to access the current location, when the user enters a food item in the "recipe name" search bar and clicks the "search" button the list of different ways to make the dish are displayed under "how to make" section of the web page.
 * When the user enters a location in the "place" search bar the venues/restaurants/places where the respective food item is available are displayed under the "where to find" section of the web page.
 * In the "where to find" section there is a map icon beside every venue listed which when clicked will be redirected to the maps that shows the route from the user's current location to the respective destination.
 
