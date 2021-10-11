@@ -9,7 +9,7 @@
 ### Partner Details : 
 <br>Partner Name : Lakshmi Manjusha Namburi
 <br>Partner Email : mnb2v@umsystem.edu
-<br>Partner's Repository : https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ManjushaNamburi
+<br>Partner's Repository : https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ManjushaNamburi/tree/main/Source/src/app
 
 ## Given Task :  For this task, we need to implement the update and delete operations in Mongodb, Node js and Angular by which the user should be able to update the book details and delete the book in the Library Management System.
 
