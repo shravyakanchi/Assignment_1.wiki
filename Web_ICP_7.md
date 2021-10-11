@@ -1,6 +1,6 @@
 # Welcome to ICP_7 Wiki!
 
-## Given Task :  For this task, we need to implement the update and delete operations in Mongodb and use Angular by which the user should be able to update the book details and delete the book in the Library Management System.
+## Given Task :  For this task, we need to implement the update and delete operations in Mongodb, Node js and Angular by which the user should be able to update the book details and delete the book in the Library Management System.
 
 ### Description about the "Library Management System" Task: 
 
@@ -24,9 +24,9 @@
 
 ## Description of how the Application works: 
 * Initially the Home page is displayed with the list of details of all the existing books in the Library with a add symbol above the list.
-* When the "+" is clicked the page is navigated to a page where the user is asked to enter the details like "ISBN" which is the unique number to a book, Title, Author of the book, description, publisher and the publisher of the book in order to save to the Library Management System.
-* After which the details of the book are displayed along with the edit and delete buttons at the bottom by clicking which the user will be able to update the details as well as delete the book respectively.
-* now the book is added to the list in the home page if the user wishes to edit/delete he can click on the book he wished to perform the operations by which he will be redirected to the details, edit and delete page.
+* When the "+" is clicked the page is navigated to a page where the user is asked to enter the details like "ISBN" which is the unique number to a book, Title, Author of the book, description, publisher and the published year of the book in order to save the details to the Library Management System.
+* After which the details of the book are displayed along with the edit and delete buttons at the bottom by clicking which the user will be able to update the details as well as delete the book details respectively.
+* When the book is added to the list in the home page if the user wishes to edit/delete he can click on the book he wishes to perform the desired operations on which he will be redirected to the details, edit and delete page.
 
 
 ### Below are the Screen shots of the output for the web application: 
