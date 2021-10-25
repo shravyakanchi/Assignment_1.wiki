@@ -27,8 +27,11 @@
 
 ### The below screen shots are the code snippets for this application:
 ### The screenshots of XML files: 
+#### Code snippet for AndroidManifest.xml : 
 ![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%208/Manifest.jpeg)
+#### Code snippet for activity_main.xml : 
 ![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%208/XML_1.jpeg)
+#### Code snippet for activity_home.xml : 
 ![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%208/XML_2.jpeg)
 
 ### The screen shots of Java files :
