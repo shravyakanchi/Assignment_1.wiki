@@ -21,8 +21,8 @@
 
 * Firstly, I have downloaded and installed JDK (Java Development Kit) and Android Studio in order to build the Login application for the mobile. 
 * After that, I have created a project in Android Studio along with two empty activities with .java and .xml extensions.
-* One of the empty activity created is used for Login page(MainActivity.java,activity_main.xml) and the other one is used for welcome screen(HomePage.java, activity_home_page.xml).
-* In the xml files : activity_main.xml, activity_home_page.xml I have defined the structure of the application so that the required fields appear on the home and login page accordingly.
+* One of the empty activity created is used for Login page(MainActivity.java,activity_main.xml) and the other one is used for welcome screen(HomeActivity.java, activity_home.xml).
+* In the xml files : activity_main.xml, activity_home.xml I have defined the structure of the application so that the required fields appear on the home and login page accordingly.
 * In the MainActivity.java file I have defined the logic to take the username and password. Also I have defined the logic to display the error message when the user enters the invalid credentials.
 
 ### The below screen shots are the code snippets for this application:
