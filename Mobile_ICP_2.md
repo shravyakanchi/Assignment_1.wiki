@@ -20,10 +20,10 @@
 
 ### Description about the "Pizza Ordering" Application Task: 
 
-* Firstly, I have First I have created three empty Activities with file extensions as .java and .xml.
-* The empty activities created are used for Welcome page(MainActivity.java, activity_main.xml), order page(OrderActivity.java, activity_order.xml) and the  for Summary page(summaryActivity.java, activity_summary.xml)respectively.
+* Firstly,I have created three empty Activities with file extensions as .java and .xml.
+* These empty activities created are used for Home page(MainActivity.java, activity_main.xml), order page(OrderActivity.java, activity_order.xml) and the  for Summary page(summaryActivity.java, activity_summary.xml)respectively.
 * In all the three XML files : I have dragged and dropped the required fields like customer name, buttons, checkbox, radio buttons into the layout that will be displayed on the Mobile Application and controlled in a way so that all the fields are properly aligned on the application.
-* In the.java files : I have defined the logic for the Order,Summary and Go to Order buttons so that they perform the required functions  like submitting the order and sending an email of summary of the order, creating the summary and displaying it in the list view and navigate back to order screen respectively.
+* In the .java files : I have defined the logic for the Order, Summary and Go to Order buttons so that they perform the required functions  like submitting the order and sending an email of summary of the order, creating the summary and displaying it in the list view and navigate back to order screen respectively.
 
 ### The below screen shots are the code snippets for this application:
 ### The screenshots of XML files: 
@@ -43,9 +43,9 @@
 ![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%209/Summary_java.PNG)
 ## Description of how the Application works: 
 * Initially the Home Screen is displayed with the button "Order Pizza" which when clicked the user will be redirected to the page where he/she can submit the order and get the summary.
-* After that the User will be given the option to enter the name, to select the toppings on his/her Pizza and to select the Quantity that he wants.
-* After entering the specifications for the pizza two buttons will be displayed in the bottom "Order" and "Submit"on clicking which the Order will be submitted and sent to gmail and the summary of the order will be previewed respectively. 
-* At the end the details of the Pizza ordered will be displayed along with the "Go to Order" which when clicked will be navigated back to the Pizza ordering page.
+* After that the User will be given the option to enter the name, to select the toppings on his/her Pizza and to select the Quantity that he/she wants.
+* After entering the specifications for the pizza two buttons will be displayed side by side in the bottom "Order" and "Submit"on clicking which the Order will be submitted and sent to gmail and the summary of the order will be previewed respectively. 
+* At the end the details of the Pizza ordered will be displayed along with the "Go to Order" button which when clicked will be navigated back to the Pizza ordering page.
 
 
 ### Below are the screenshots of the output for the "Pizza Ordering" Mobile application: 
