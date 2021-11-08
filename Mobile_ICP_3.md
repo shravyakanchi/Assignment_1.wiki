@@ -9,59 +9,63 @@
 ### Partner Details : 
 <br>Partner Name : Lakshmi Manjusha Namburi
 <br>Partner Email : mnb2v@umsystem.edu
-<br>Partner's Repository : https://github.com/UMKC-APL-WebMobileProgramming/ICP7-ManjushaNamburi/tree/main/Source/src/app
+<br>Partner's Repository : https://github.com/UMKC-APL-WebMobileProgramming/ICP10-ManjushaNamburi
 
 ## Given Task :  For this ICP we have been asked to build a mobile application using JDK and Android Studio that has the following features : 
 * The main activity must contain a list of earthquakes.
 * On clicking any item in the list of Earthquakes, the user must be navigated to the webpage of USGS which contains further information about the earthquake in the web browser.
-* Follow all the three TODO instructions in the QueryUtils.java file and two more TODO instructions in the EarthquakeActivity.java file and AndroidManifest.xml to complete the functionality.
+* To follow all the three TODO instructions in the QueryUtils.java file and two more TODO instructions in the EarthquakeActivity.java file and AndroidManifest.xml to complete the functionality.
 
 ### Description about the "Earthquake Application" Task: 
-
-* Firstly, I have downloaded and installed JDK (Java Development Kit) and Android Studio in order to build the Login application for the mobile. 
-* After that, I have created a project in Android Studio along with two empty activities with .java and .xml extensions.
-* One of the empty activity created is used for Login page(MainActivity.java,activity_main.xml) and the other one is used for welcome screen(HomeActivity.java, activity_home.xml).
-* In the xml files : activity_main.xml, activity_home.xml I have defined the structure of the application so that the required fields appear on the home and login page accordingly.
-* In the MainActivity.java file I have defined the logic to take the username and password. Also I have defined the logic to display the error message when the user enters the invalid credentials.
+#### we have implemented five TO DO tasks as mentioned below : 
+*For the first TO DO task we have created a URL to make a GET request.
+* For the second TO DO we have performed read operation from the URL connection and stored the JSON response as a string.
+*For the third TO DO we have parsed this JSON response string into JSON object to get the values of earthquake parameters like: magnitude, Place, time and URL. 
+*For the fourth TO DO we have performed the operation by creating an intent to view the earthquake URI. Then we have sent the created intent to launch a new activity.
+*For the fifth TO DO we have provided the internet permissions in the AndroidManifest.xml file.
 
 ### The below screen shots are the code snippets for this application:
 ### The screenshots of XML files: 
 #### Code snippet for AndroidManifest.xml : 
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%208/Manifest.jpeg)
-#### Code snippet for activity_main.xml : 
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%208/XML_1.jpeg)
-#### Code snippet for activity_home.xml : 
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%208/XML_2.jpeg)
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/AndroidManifest.PNG)
+#### Code snippet for activity.xml : 
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/Activity_xml.PNG)
+#### Code snippet for list_1.xml : 
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/List1_xml.PNG)
+#### Code snippet for list_2.xml : 
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/List2_xml.PNG)
 
 ### The screen shots of Java files :
-#### Below is code snippet for Home page:
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%208/Java_1.jpeg)
+#### Below is code snippet for QueryUtils.java:
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/Queryutils_java.PNG)
 #### Below is code snippet for Main Activity page:
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%208/Java_2.jpeg)
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/Mainactivity_java.PNG)
 
-## Description of how the Application works: 
-* Initially the Home Screen is displayed where there will be to fields that are "Username" and "Password" along with the "login" button. 
-* When the user enters the valid credentials and clicks on the "Login" button the application will be navigated to the user Home Screen where there is a Logout button.
-* If the user clicks on "Logout" button he will be redirected back to the login screen. 
-* When the user enters invalid credentials and error message pops up saying "Invalid Login Username and/or Password".
+### The screen shots of five TO DO tasks : 
+#### Below is code snippet for TO DO - 1:
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/Todo_1.PNG)
+#### Below is code snippet for TO DO - 2:
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/Todo_2.PNG)
+#### Below is code snippet for TO DO - 3:
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/Todo_3.PNG)
+#### Below is code snippet for TO DO - 4:
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/Todo_4.PNG)
+#### Below is code snippet for TO DO - 5:
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/Todo_5.PNG)
 
+## Description of how the "EarthQuake" Application works:
+* Initially the Home Screen is displayed where there will be a list of places with the URLS of locations where earthquake is detected along with the Magnitude, Date, time, Location.
+* when the user clicks on any of the place in the list it will be navigated to the "USGS" web page along will all the detailed information about the earth quake.
 
 ### Below are the screenshots of the output for the Mobile application: 
 
-#### The below is the screenshot of the Home screen of the "Login" Application: 
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%208/Start_page.jpeg)
+#### The below is the screenshot of the Home screen of the "Earthquake" Application: 
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/Output_1.PNG)
 
-#### The below is the screenshot of the screen with valid login credentials and Login Button : 
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%208/Home_valid_cred.jpeg)
+#### The below is the screenshot of the screen after navigating to USGS web page with earthquake information :
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/Output_2.PNG) 
 
-#### The below is the screenshot of the screen with "Logout" button : 
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%208/Logout.jpeg)
 
-#### The below is the screenshot of Invalid Credentials : 
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%208/Invalid_cred.jpeg)
-
-### The below is the screenshot of the error message: 
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%208/Error_op.jpeg)
 
 
 
