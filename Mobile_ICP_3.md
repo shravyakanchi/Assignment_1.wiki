@@ -18,11 +18,11 @@
 
 ### Description about the "Earthquake Application" Task: 
 #### we have implemented five TO DO tasks as mentioned below : 
-*For the first TO DO task we have created a URL to make a GET request.
+* For the first TO DO task we have created a URL to make a GET request.
 * For the second TO DO we have performed read operation from the URL connection and stored the JSON response as a string.
-*For the third TO DO we have parsed this JSON response string into JSON object to get the values of earthquake parameters like: magnitude, Place, time and URL. 
-*For the fourth TO DO we have performed the operation by creating an intent to view the earthquake URI. Then we have sent the created intent to launch a new activity.
-*For the fifth TO DO we have provided the internet permissions in the AndroidManifest.xml file.
+* For the third TO DO we have parsed this JSON response string into JSON object to get the values of earthquake parameters like: magnitude, Place, time and URL. 
+* For the fourth TO DO we have performed the operation by creating an intent to view the earthquake URI. Then we have sent the created intent to launch a new activity.
+* For the fifth TO DO we have provided the internet permissions in the AndroidManifest.xml file.
 
 ### The below screen shots are the code snippets for this application:
 ### The screenshots of XML files: 
