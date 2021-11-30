@@ -9,7 +9,8 @@
 ### Partner Details : 
 <br>Partner Name : Lakshmi Manjusha Namburi
 <br>Partner Email : mnb2v@umsystem.edu
-<br>Partner's Repository : https://github.com/UMKC-APL-WebMobileProgramming/ICP10-ManjushaNamburi
+<br>Partner's Repository : https://github.com/UMKC-APL-WebMobileProgramming/ICP12-ManjushaNamburi
+
 
 ## Given Task :  For this ICP we have been asked to do the following: 
 * Add the following functionalities to the given Sql lite source code : 
@@ -28,58 +29,52 @@
 * I have also added UpdatetoDB() function for updating the employee records then I have created an instance for the database and used the Where clause to select the record to be updated as well.
 
 ### The below screen shots are the code snippets for the SQL lite task:
-### The screenshots of XML files: 
-#### Code snippet for AndroidManifest.xml : 
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/AndroidManifest.PNG)
-#### Code snippet for activity.xml : 
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/Activity_xml.PNG)
-#### Code snippet for list_1.xml : 
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/List1_xml.PNG)
-#### Code snippet for list_2.xml : 
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/List2_xml.PNG)
-
-### The screen shots of Java files :
-#### Below is code snippet for QueryUtils.java:
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/Queryutils_java.PNG)
-#### Below is code snippet for Main Activity page:
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/Mainactivity_java.PNG)
-
-### The screen shots of five TO DO tasks : 
-#### Below is code snippet for TO DO - 1:
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/Todo_1.PNG)
-#### Below is code snippet for TO DO - 2:
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/Todo_2.PNG)
-#### Below is code snippet for TO DO - 3:
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/Todo_3.PNG)
-#### Below is code snippet for TO DO - 4:
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/Todo_4.PNG)
-#### Below is code snippet for TO DO - 5:
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/Todo_5.PNG)
+#### The below is the screenshot for activity page
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/SQLite_activity_code.PNG)
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/SQLite_code.PNG)
 
 ### Description about the "Signing/Signup" with Firebase Task: 
 * I have added Logout Feature to the application.
 * In the Java file I have added the functionality for Logout button which when clicked we will get redirected from home page to sign in page. 
 
 ### The screen shots of code snippets for this task : 
+#### The below are the screenshots for the Delete, logout and home page code : 
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/Firebase_homeactivity_code.PNG)
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/Firebase_home_code.PNG)
+
+#### The below is the screenshot of the database: 
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/Firebase_database.PNG)
 
 ## Description of how the "Employer/Employee" activity and "Login/Logout"  Application works:
-* Initially the Home Screen is displayed where there will be a list of places with the URLS of locations where earthquake is detected along with the Magnitude, Date, time, Location.
-* when the user clicks on any of the place in the list it will be navigated to the "USGS" web page along will all the detailed information about the earth quake.
+* Initially, the Home Screen has the Employee/employer buttons which when clicked the user can enter the details of the respective activities the employee/employer. 
+* After the details we have added the update and delete buttons to the employee page which when clicked the user can update the details of the employee or delete the existing details respectively.
+* Using Firebase we have created the Delete and logout buttons to the existing user details page which when clicked the user can delete the details of the user as well as logout after signing in.
 
 ### Below are the screenshots of the output for the Mobile application: 
 
-#### The below is the screenshot of the Home screen of the "Earthquake" Application: 
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/Output_1.PNG)
+#### The below is the screenshot of the Home screen of the "Employee/Employer" Activity Page: 
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/SQLite_homepage.PNG)
 
-#### The below is the screenshot of the screen after navigating to USGS web page with earthquake information :
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2010/Output_2.PNG) 
+#### The below is the screenshot of the screen for entering Employee Details :
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/SQLite_employee.PNG)
 
+#### The below is the screenshot of the screen for entering Employer Details
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/SQLite_employer.PNG)
 
+#### The below is the screenshot of the Home Screen: 
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/Firebase_home.PNG)
 
+#### The below is the screenshot of the Realtime database: 
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/Firebase_realtimedatabase.PNG)
 
+#### The below is the screenshot of the Sign in screen: 
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/Firebase_signin.PNG)
 
+#### The below is the screenshot of the Sign up screen:
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/Firebase_signup.PNG)
 
-
+#### The below is the screenshot of the Logout and Delete screen:
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/Firebase_update_delete.PNG)
 
 
 
