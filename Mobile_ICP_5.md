@@ -46,7 +46,7 @@
 ![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/Firebase_database.PNG)
 
 ## Description of how the "Employer/Employee" activity and "Login/Logout"  Application works:
-* Initially, the Home Screen has the Employee/employer buttons which when clicked the user can enter the details of the respective activities the employee/employer. 
+* Using Sqlite, Initially, the Home Screen has the Employee/employer buttons which when clicked the user can enter the details of the respective activities the employee/employer. 
 * After the details we have added the update and delete buttons to the employee page which when clicked the user can update the details of the employee or delete the existing details respectively.
 * Using Firebase we have created the Delete and logout buttons to the existing user details page which when clicked the user can delete the details of the user as well as logout after signing in.
 
