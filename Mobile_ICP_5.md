@@ -42,9 +42,6 @@
 ![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/Firebase_homeactivity_code.PNG)
 ![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/Firebase_home_code.PNG)
 
-#### The below is the screenshot of the database: 
-![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/Firebase_database.PNG)
-
 ## Description of how the "Employer/Employee" activity and "Login/Logout"  Application works:
 * Using Sqlite, Initially, the Home Screen has the Employee/employer buttons which when clicked the user can enter the details of the respective activities the employee/employer. 
 * After the details we have added the update and delete buttons to the employee page which when clicked the user can update the details of the employee or delete the existing details respectively.
@@ -76,6 +73,8 @@
 #### The below is the screenshot of the Logout and Delete screen:
 ![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/Firebase_update_delete.PNG)
 
+#### The below is the screenshot of the database: 
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2012/Firebase_database.PNG)
 
 
 
