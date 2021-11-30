@@ -1,7 +1,7 @@
 # Welcome to ICP_12 Wiki!
 
 ## Details of the Group: 
-### Mobile ICP_10:
+### Mobile ICP_5:
 <br>ICP Group number : 23 
 <br>Names : Shravya Sri Kanchi, Lakshmi Manjusha Namburi.
 <br>Email : skff4@umsystem.edu , mnb2v@umsystem.edu.
