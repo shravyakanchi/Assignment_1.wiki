@@ -31,10 +31,13 @@
 * For this task, I have used the source code given in speech-to-text use case and made the appropriate changes for the "Medical Assistant" Application. It contains all the the functionalities that are given in the task description. The on InIt function displays hello, whenever the app is loaded, whereas the start voice input displays the google Speech-to-text prompt and starts recognizing the voice.
 
 ### The below screen shots are the code snippets for Medical Assistant Application:
+#### The below are the code snippets for main activity:
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2013/activity_xml.PNG)
 ![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2013/Maincode_1.PNG)
 ![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2013/Maincode_2.PNG)
 ![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2013/Maincode_3.PNG)
-
+#### The below are the code snippets for Manifest file:
+![](https://github.com/shravyakanchi/Assignment_1/blob/main/Documentation/ICP%20-%2013/androidmanifest.PNG)
 ## Description of how the "Medical assistant" Application works:
 * Initially the user opens the application and the hello message is displayed.
 * Later the User clicks on the tap to speak icon at the bottom and says "Hello" and the application asks for the name of the user.
