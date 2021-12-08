@@ -21,10 +21,10 @@
 6. Extract the name of the user and then save it as editor level.
 7. Also, show the name on the screen 
 8. When the user asks the following questions, appropriate answers should be given:
-> I am not feeling well. What should I do? - I can understand. Please tell your symptoms in short.
-> Thank you, my Medical Assistant - Thank you too + <user name>+ Take care.
-> What time is it? - The time is +<current time>
-> What medicines should I take? - I think you have a fever. Please take this medicine.
+> * I am not feeling well. What should I do? - I can understand. Please tell your symptoms in short.
+> * Thank you, my Medical Assistant - Thank you too + <user name>+ Take care.
+> * What time is it? - The time is +<current time>
+> * What medicines should I take? - I think you have a fever. Please take this medicine.
 
 
 ### Description about the "Medical Assistant"  Task: 
